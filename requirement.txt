@@ -1,0 +1,11 @@
+---
+
+# requirements.txt
+
+```txt id="h7p82m"
+tensorflow
+streamlit
+numpy
+pillow
+opencv-python
+matplotlib
